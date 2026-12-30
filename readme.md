@@ -155,6 +155,7 @@ A curated list of resources, tools, and best practices to enhance efficiency acr
 - **[Streaks](https://streaksapp.com/)**  - *Review* - A habit tracking app that helps you build and maintain good habits by completing streaks.
 - **[SuperBetter](https://www.superbetter.com/)**  - *Review* - A resilience-building app that turns your health and wellness challenges into a game.
 - **[Fitness Blender](https://www.fitnessblender.com/)**  - *Review* - Free workout videos and fitness plans for all levels, focusing on strength, cardio, and flexibility.
+- **[Fasting Timer: 16:8 OMAD](https://play.google.com/store/apps/details?id=com.play3rs.fasting&referrer=utm_source%3Dgithub%26utm_campaign%3Dawesome-efficiency)**  - *Review* - An offline intermittent fasting timer for 16:8, 18:6 and OMAD that logs every fast, with history, streaks, a weight log and a home screen widget (Android).
 
 ## Personal Finance Efficiency
 
